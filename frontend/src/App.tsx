@@ -67,7 +67,7 @@ function App() {
   return (
     <div className="app">
       <header>
-        <h1>TaskFlow</h1>
+        <h1>My app</h1>
         <p>Gestionnaire de Tâches</p>
         <p className="stats">
           À faire : {counts.todo} · En cours : {counts.in_progress} · Terminées : {counts.done}
